@@ -319,6 +319,16 @@ def sc_wef(draw, box):
               fill=NAVY)
 
 
+def sc_congo(draw, box):
+    x0, y0, x1, y1 = box
+    draw.rectangle(box, fill=(226, 232, 214))
+    draw.polygon([(x0 + 10, y1 - 5), (x0 + 48, y0 + 7), (x0 + 86, y1 - 5)],
+                 fill=(84, 124, 84))
+    draw.polygon([(x0 + 66, y1 - 5), (x0 + 102, y0 + 11), (x0 + 138, y1 - 5)],
+                 fill=(66, 104, 70))
+    draw.ellipse([x0 + 150, y0 + 8, x0 + 162, y0 + 20], fill=RED)
+
+
 CARDS = [
     (5, "N. KOREA · CHINA", "Kim home by train",
      "Back from China state visit", "OFFICIAL", sc_train),
@@ -342,8 +352,8 @@ CARDS = [
      "Milei, Lula due to meet", "CONFIRMED", sc_flags),
     (15, "UGANDA · CULTURE", "Kampala farewell",
      "Requiem mass, tribute gig", "CONFIRMED", sc_candles),
-    (16, "ECONOMY · DAVOS", "Lagarde to lead WEF",
-     "Picked Friday, reported", "REPORTED", sc_wef),
+    (16, "CONGO · CONFLICT", "Congo violence persists",
+     "Rebels fight on, a year on", "REPORTED", sc_congo),
 ]
 
 ALSO = [
@@ -353,22 +363,22 @@ ALSO = [
     "20 US John Bolton faces sentencing",
     "21 FAITH Hanukkah first candle at sundown",
     "22 CLIMATE IMO carbon talks: no deal",
-    "23 IRAN Eurasian summit hosted in Tehran",
+    "23 EUROPE Polish chief warns on air defence",
     "24 EUROPE Shadow-fleet clampdown vowed",
     "25 AMERICAS Indigenous remains head home",
     "26 AFRICA Somalia cholera at 2026 high",
     "27 ASIA Vietnam flood emergency declared",
     "28 MEDIA NYT shuts down its APIs (Reuters)",
-    "29 AFRICA Singeli wins UNESCO listing",
+    "29 US Navy receives 10,000th Tomahawk",
     "30 ASIA Nepal declares flood missing dead",
-    "31 LEBANON Beirut roads blocked",
+    "31 ECONOMY OECD lifts growth forecast 3.2%",
     "32 YEMEN Houthi missile downed: claim",
     "33 EUROPE OSCE ends without chair deal",
     "34 JAPAN Births rise first in a decade",
     "35 AFRICA Nigeria 90,000 km fibre build",
     "36 EUROPE Russia summons UK, France envoys",
     "37 SECURITY NATO flank build-up reported",
-    "38 AFRICA Congo rebel violence persists",
+    "38 ECONOMY Lagarde picked to lead WEF",
     "39 AMERICAS El Salvador economy takes off",
     "40 TECH Turkiye unveils $30bn AI plan",
 ]
@@ -403,8 +413,8 @@ PINS = {1: (0.545, 0.25), 2: (0.685, 0.40), 3: (0.625, 0.37),
         4: (0.565, 0.40), 5: (0.79, 0.31), 6: (0.825, 0.44),
         7: (0.60, 0.19), 8: (0.875, 0.70), 9: (0.185, 0.32),
         10: (0.50, 0.34), 11: (0.855, 0.54), 12: (0.145, 0.36),
-        13: (0.805, 0.34), 14: (0.295, 0.66), 15: (0.545, 0.56),
-        16: (0.465, 0.295)}
+        13: (0.805, 0.34), 14: (0.295, 0.66), 15: (0.555, 0.545),
+        16: (0.52, 0.52)}
 
 
 def draw_map(draw, box):
@@ -453,7 +463,8 @@ def main():
     d.text((26, 32), "Friday 4 December 2026", font=font(SERIF_B, 56),
            fill=WHITE)
     d.text((28, 98), "Kyiv mourns its dead · India's surprise rate hike · "
-           "Iran's mine claim · Gaza floods — each dated 4 Dec",
+           "Iran's mine claim · Gaza floods · Congo violence — each "
+           "dated 4 Dec",
            font=font(SANS_B, 13.5), fill=(205, 216, 238))
 
     # numbers strip
