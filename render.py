@@ -340,6 +340,12 @@ ALSO = [
     "36 JAPAN Births rise first in a decade",
     "37 AFRICA Nigeria 90,000 km fibre build",
     "38 TECH BoE urges quantum-safe keys",
+    "39 EUROPE Russia summons UK, France envoys",
+    "40 SECURITY NATO flank build-up reported",
+    "41 AFRICA Congo rebel violence persists",
+    "42 AMERICAS El Salvador economy takes off",
+    "43 TECH Turkiye unveils $30bn AI plan",
+    "44 MARKETS Bitcoin slips below $50k: reported",
 ]
 
 
@@ -415,7 +421,7 @@ def main():
     # masthead
     d.rectangle([0, 0, W, 124], fill=NAVY)
     d.text((28, 12), "THE WORLD IN ONE DAY", font=font(SANS_B, 14), fill=GOLD)
-    rt = "38 DATED STORIES · 6 CONTINENTS · TIMES UTC"
+    rt = "44 DATED STORIES · 6 CONTINENTS · TIMES UTC"
     fnt = font(SANS_B, 13)
     d.text((996 - d.textlength(rt, font=fnt), 12), rt, font=fnt, fill=WHITE)
     d.text((26, 32), "Friday 4 December 2026", font=font(SERIF_B, 56),
@@ -483,12 +489,12 @@ def main():
     draw_map(d, [28, 732, 500, 908])
     d.rounded_rectangle([508, 732, 996, 908], radius=8, fill=CARD,
                         outline=LINE)
-    d.text((520, 739), "ALSO ON FRIDAY 4 DECEMBER · 16–38",
+    d.text((520, 739), "ALSO ON FRIDAY 4 DECEMBER · 16–44",
            font=font(SANS_B, 13), fill=NAVY)
     col_w = 238
     for i, item in enumerate(ALSO):
         col, row = i % 2, i // 2
-        text_block(d, (520 + col * col_w, 760 + row * 11), item,
+        text_block(d, (520 + col * col_w, 758 + row * 10.2), item,
                    font(SANS, 10), INK, col_w - 6, leading=0, max_lines=1)
 
     # footer
@@ -504,7 +510,7 @@ def main():
                "REPORTED reported, not confirmed · CLAIM one side, "
                "unverified. Drawings are illustrations, not photos.",
                font(SANS, 11.5), (214, 222, 242), 944, leading=2, max_lines=2)
-    d.text((40, 988), "38 stories · pins 1–15 on map · heroes carry WHY IT "
+    d.text((40, 988), "44 stories · pins 1–15 on map · heroes carry WHY IT "
            "MATTERS", font=font(SANS_B, 11.5), fill=GOLD)
 
     img.save("poster.png", optimize=True)

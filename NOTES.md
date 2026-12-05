@@ -28,7 +28,12 @@ flood-missing declared dead; Beirut roads blocked; Nobel committee head
 no second term; Houthi missile downed (coalition claim); Lagarde picked
 to lead the WEF (reported 4 Dec); OSCE ministerial ends without chair
 deal; Japan births rise first in over a decade; Nigeria begins
-90,000 km fibre build; Bank of England urges quantum-safe encryption.
+90,000 km fibre build; Bank of England urges quantum-safe encryption;
+Russia summons UK and French ambassadors; satellite imagery of Russian
+build-up along NATO's north-east flank (reported Fri); Congo rebel
+violence a year after a claimed end; El Salvador economy takes off after
+gang crackdown; Turkiye outlines $30bn AI mobilisation by 2030; Bitcoin
+reportedly below $50,000 in evening reports (labelled reported).
 
 ## DATE CHECK — not counted
 Kyiv strikes 2–3 Dec (Friday mourning counted instead); chess Game 8 draw
