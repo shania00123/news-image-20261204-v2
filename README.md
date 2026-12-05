@@ -6,7 +6,7 @@
 
 Entry for make.fun `news-image-20261204`: https://make.fun/bounty/news-image-20261204
 
-`poster.png` is the 1024×1024 front page for Friday 4 December 2026 (44 dated
+`poster.png` is the 1024×1024 front page for Friday 4 December 2026 (40 dated
 stories). `main.py` validates the PNG header and size, then copies the poster
 byte-for-byte to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png` when
 that variable is set). `render.py` is the offline drawing script used to
